@@ -247,7 +247,8 @@ export class Login {
                     this.router.navigate(['/']);
                 },
                 error: (err) => {
-                    this.messageService.add({ severity: 'error', summary: 'Error', detail: 'Credenciales inválidas' });
+                    const errorMessage = err.error?.message || err.error?.error || 'Credenciales inválidas';
+                    this.messageService.add({ severity: 'error', summary: 'Error', detail: errorMessage });
                 }
             });
         }
