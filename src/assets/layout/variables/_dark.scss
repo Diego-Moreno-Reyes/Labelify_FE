@@ -1,0 +1,30 @@
+:root[class*='app-dark'] {
+    --surface-ground: var(--p-surface-950);
+    --code-background: var(--p-surface-800);
+    --code-color: var(--p-surface-100);
+
+    --color-red-background: var(--p-red-900);
+    --color-red-text: var(--p-red-200);
+
+    --color-gray-step: #6b7280;
+    --color-surface-soft: rgba(255, 255, 255, 0.06);
+
+
+    --icon-blue-bg: #0c4a6e;
+    --icon-blue-color: #7dd3fc;
+
+    --icon-purple-bg: #3b0764;
+    --icon-purple-color: #e9d5ff;
+
+    --icon-teal-bg: #134e4a;
+    --icon-teal-color: #5eead4;
+
+    --risk-medium-bg: #3b2a1a;
+    --risk-medium-text: #f59e0b;
+
+    --icon-green-bg: #14532d;
+    --icon-green-color: #86efac;
+
+    --icon-red-bg: #7f1d1d;
+    --icon-red-color: #fecaca;
+}
